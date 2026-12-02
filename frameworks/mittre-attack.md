@@ -1,16 +1,20 @@
 # MITRE ATT&CK
 
-## Reconhecimento (Reconnaissance, TA0043)
-**O que é:**
+## Varredura Ativa (Active Scanning, T1595)
+**O que é:** Os adversários podem executar varreduras de reconhecimento ativo para coletar informações que podem ser usadas durante ataques.
 
-**Exemplos de técnicas:**
-- Active Scanning (T1595): varredura direta no alvo
-- Gather Victim Host Information (T1592): dados de sistemas e versões
-- Search Open Websites/Domains (T1593): busca em fontes abertas
+**Subtécnicas:**
+- **T1595.001, Scanning IP Blocks:** varre faixas de IP do alvo para
+  descobrir quais endereços estão ativos.
+- **T1595.002, Vulnerability Scanning:** procura versões e falhas
+  conhecidas nos serviços encontrados.
+- **T1595.003, Wordlist Scanning:** testa listas de palavras para achar
+  diretórios, arquivos, subdomínios ou páginas escondidas.
 
-**Como se liga ao OSINT:**
+**Diferença para o reconhecimento passivo:** aqui há contato direto com
+o alvo, então deixa rastro nos logs.
 
-**Como o defensor detecta ou reduz:** limitar informações públicas
-e monitorar varreduras nos logs.
+**Como detectar:** muitas requisições vindas do mesmo IP, picos de
+conexões em portas diferentes e acessos a caminhos que não existem, processos que utilizam a rede que não se comunicam com ela ou que nunca foram vistos antes e protocolos que não segue padrão ou fluxo esperado de tráfego.
 
-**O que eu aprendi:** 
+**O que eu aprendi:**
