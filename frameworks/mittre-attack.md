@@ -19,4 +19,4 @@ conexões em portas diferentes e acessos a caminhos que não existem, processos 
 **T1595.002:** Arquivos que normalmente não iniciam conexões para os respectivos protocolos e pacotes estranhos que não pertencem a fluxos estabelecidos
 **T1595.003:** Varreduras em grandes quantidades originadas de uma única fonte podem ser um atacante ou botnet.
 
-Varredura ativa, técnica T1595 - Empresarial | MITRE ATT&CK® https://share.google/nuDjpMFqibVVw9bjP
+Fonte: https://attack.mitre.org/techniques/T1595/
