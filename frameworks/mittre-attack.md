@@ -17,4 +17,4 @@ o alvo, então deixa rastro nos logs.
 **Como detectar:** muitas requisições vindas do mesmo IP, picos de
 conexões em portas diferentes e acessos a caminhos que não existem, processos que utilizam a rede que não se comunicam com ela ou que nunca foram vistos antes e protocolos que não segue padrão ou fluxo esperado de tráfego.
 
-**O que eu aprendi:**
+**O que eu aprendi:** Como os atacantes coletam as informações desejadas através da varredura e suas subtécnicas e a forma de detectar cada uma delas para se prevenir
