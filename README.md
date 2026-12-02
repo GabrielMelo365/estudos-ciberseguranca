@@ -20,7 +20,7 @@ Estudando cibersegurança e OSINT.
 - [ ] Preparação para Security+
 
 ## Contato
-LinkedIn: [seu link]
+LinkedIn:
 
 ## Aviso
 Todo o conteúdo vem de labs autorizados. Não publico flags,
