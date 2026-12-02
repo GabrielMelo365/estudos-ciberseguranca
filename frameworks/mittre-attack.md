@@ -14,7 +14,7 @@ o alvo, então deixa rastro nos logs.
 **Como detectar:** muitas requisições vindas do mesmo IP, picos de
 conexões em portas diferentes e acessos a caminhos que não existem, processos que nunca usaram a rede e passam a se conectar ou que nunca foram vistos antes e protocolos que não seguem padrão ou fluxo esperado de tráfego.
 
-**O que eu aprendi:** Como os atacantes coletam as informações desejadas através da varredura e suas subtécnicas e as formas de detectar elas: - **Varredura ativa (T1595):** Fluxos de dados incomum, pacotes estranhos que não pertencem a fluxos estabelecidos, padrões de tráfegos sem necessidade ou anômalos.
+**O que eu aprendi:** Como os atacantes coletam as informações desejadas através da varredura e suas subtécnicas e as formas de detectar elas: -**Varredura ativa (T1595):** Fluxos de dados incomum, pacotes estranhos que não pertencem a fluxos estabelecidos, padrões de tráfegos sem necessidade ou anômalos.
 - **T1595.001:** Tentativas de conexões repetidas e comportamento de varredura incomum 
 - **T1595.002:** Arquivos que normalmente não iniciam conexões para os respectivos protocolos e pacotes estranhos que não pertencem a fluxos estabelecidos
 - **T1595.003:** Varreduras em grandes quantidades originadas de uma única fonte podem ser um atacante ou botnet.
