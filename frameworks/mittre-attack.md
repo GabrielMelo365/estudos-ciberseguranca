@@ -6,7 +6,7 @@
 **Subtécnicas:**
 - **T1595.001, Scanning IP Blocks:** Os  atacantes analisam o bloco de IP da vítima para coletar informações sobre a rede e ver quais endereços estão ativos 
 - **T1595.002, Vulnerability Scanning:** As varreduras de vulnerabilidade coletam software em execução e os números de versão por meio de banners de servidor, os atacantes utilizam esses dados para busca de serviços vulneráveis 
-- **T1595.003, Wordlist Scanning:** Os atacantes criam listas de palavras personalizadas e específicas para cada alvo usando os dados coletados e utilizam rastreamento ou força bruta para entrar em páginas antigas ou arquivos.
+- **T1595.003, Wordlist Scanning:** Os atacantes criam listas de palavras personalizadas e específicas para cada alvo usando os dados coletados e utilizam rastreamento ou força bruta para encontrar páginas antigas, pastas ou arquivos.
 
 **Diferença para o reconhecimento passivo:** aqui há contato direto com
 o alvo, então deixa rastro nos logs.
@@ -15,9 +15,11 @@ o alvo, então deixa rastro nos logs.
 conexões em portas diferentes e acessos a caminhos que não existem, processos que nunca usaram a rede e passam a se conectar ou que nunca foram vistos antes e protocolos que não seguem padrão ou fluxo esperado de tráfego.
 
 **O que eu aprendi:** Como os atacantes coletam as informações desejadas através da varredura e suas subtécnicas e as formas de detectar elas:
-- **Varredura ativa (T1595):** Fluxos de dados incomum, pacotes estranhos que não pertencem a fluxos estabelecidos, padrões de tráfegos sem necessidade ou anômalos.
+- **Varredura ativa (T1595):** Fluxos de dados incomuns, pacotes estranhos que não pertencem a fluxos estabelecidos, tráfego desnecessário ou anômalo.
 - **T1595.001:** Tentativas de conexões repetidas e comportamento de varredura incomum 
-- **T1595.002:** Arquivos que normalmente não iniciam conexões para os respectivos protocolos e pacotes estranhos que não pertencem a fluxos estabelecidos
+- **T1595.002:** aquivos que não iniciam conexões para os respectivos protocolos e pacotes estranhos que não pertencem a fluxos estabelecidos
 - **T1595.003:** Varreduras em grandes quantidades originadas de uma única fonte podem ser um atacante ou botnet.
 
 Fonte: https://attack.mitre.org/techniques/T1595/
+
+**Prática:** (a fazer) varredura com nmap no TryHackMe 
