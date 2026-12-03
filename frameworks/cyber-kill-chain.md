@@ -13,16 +13,13 @@
 7. **Ações no objetivo (Actions on Objectives):**
 
 ## Como o defensor interrompe cada fase
-**Reconhecimento:** Descobrir o reconhecimento enquanto acontece pode demorar, mas quando descoberto, pode revelar a intenção do atacante. Os defensores utilizam esses quatro meios para interromper essa fase:
-- Recolher os registros (logs) de visitantes de Websites.
-- Colaborar com administradores web para utilizar as suas análises de navegador existente.
-- Criar detectores de comportamento de navegação exclusivos.
-- Priorizar defesas em torno de determinadas tecnologias ou pessoas com base na atividade de reconhecimento. 
+**Reconhecimento:** Mesmo com a dificuldade de identificar o reconhecimento na hora, o defensor pode recolher os logs onde mostram padrões diferentes que indicam oque o atacante queria.
 
 ## Ligação com o MITRE ATT&CK 
-Mostra como é feito o reconhecimento e o objetivo, citando exemplos por onde ataque é feito.
+A fase 1 equivale a tática de reconhecimento (TA0043) do MITRE ATT&CK. Onde é citado a varredura ativa (T1595)
 
 ## Diferença entre os dois
+- Reconhecimento: Na cyber kill chain mostra a ordem do ataque e na MITRE ATT&CK mostra as técnicas usadas em cada ataque.
 
 ## O que eu aprendi
 
