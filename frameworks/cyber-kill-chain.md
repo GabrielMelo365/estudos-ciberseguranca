@@ -13,10 +13,10 @@
 7. **Ações no objetivo (Actions on Objectives):**
 
 ## Como o defensor interrompe cada fase
-**Reconhecimento:** Mesmo com a dificuldade de identificar o reconhecimento na hora, o defensor pode recolher os logs onde mostram padrões diferentes que indicam oque o atacante queria.
+**Reconhecimento:** Mesmo com a dificuldade de identificar o reconhecimento na hora, o defensor pode recolher os logs que mostram padrões suspeitos que indicam o que o atacante queria.
 
 ## Ligação com o MITRE ATT&CK 
-A fase 1 equivale a tática de reconhecimento (TA0043) do MITRE ATT&CK. Onde é citado a varredura ativa (T1595)
+A fase 1 equivale à tática de Reconhecimento (TA0043) do MITRE ATT&CK. É nela que está a técnica de varredura ativa (T1595).
 
 ## Diferença entre os dois
 - Reconhecimento: Na cyber kill chain mostra a ordem do ataque e na MITRE ATT&CK mostra as técnicas usadas em cada ataque.
