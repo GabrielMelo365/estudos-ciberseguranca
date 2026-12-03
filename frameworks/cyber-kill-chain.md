@@ -16,7 +16,11 @@
 7. **Ações no objetivo (Actions on Objectives):**
 
 ## Como o defensor interrompe cada fase
-- Reconhecimento: Descobrir o reconhecimento enquanto acontece pode demorar, mas quando descoberto, pode revelar a intenção do atacante. Recolhendo os registros (logs) de visitantes de Websites, criar detectores de comportamento de navegação exclusivos, priorizar defesas em torno de determinadas tecnologias ou pessoas com base na atividade de reconhecimento. Esses são os meios de defesa pra essa primeira fase dos atacantes.
+- Reconhecimento: Descobrir o reconhecimento enquanto acontece pode demorar, mas quando descoberto, pode revelar a intenção do atacante.
+Recolher os registros (logs) de visitantes de Websites 
+criar detectores de comportamento de navegação exclusivos 
+priorizar defesas em torno de determinadas tecnologias ou pessoas com base na atividade de reconhecimento. 
+Esses são os meios de defesa pra essa primeira fase dos atacantes.
 
 ## Ligação com o MITRE ATT&CK
 
