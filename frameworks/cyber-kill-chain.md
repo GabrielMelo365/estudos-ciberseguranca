@@ -20,4 +20,4 @@
 
 ## O que eu aprendi
 
-Fonte:
+Fonte: Lockheed Martin, Gaining the Advantage: Applying Cyber Kill Chain Methodology to Network Defense (2015).
