@@ -23,5 +23,6 @@ A fase 1 equivale à tática de Reconhecimento (TA0043) do MITRE ATT&CK. É nela
 - O MITRE ATT&CK detalha as técnicas que o atacante usa em cada tática (objetivo).
 
 ## O que eu aprendi
+- **Fase 1 (Reconhecimento):** aprendi que cada atacante recolhe as informações antes de agir para decidir como atacar seus alvos, e que o defensor, mesmo sem detectar na hora, pode ver analisando os logs e identificar o que o atacante queria.
 
 Fonte: Lockheed Martin, Gaining the Advantage: Applying Cyber Kill Chain Methodology to Network Defense (2015).
