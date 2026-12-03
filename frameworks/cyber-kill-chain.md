@@ -22,7 +22,8 @@
 - Criar detectores de comportamento de navegação exclusivos.
 - Priorizar defesas em torno de determinadas tecnologias ou pessoas com base na atividade de reconhecimento. 
 
-## Ligação com o MITRE ATT&CK
+## Ligação com o MITRE ATT&CK 
+Mostra
 
 ## Diferença entre os dois
 
