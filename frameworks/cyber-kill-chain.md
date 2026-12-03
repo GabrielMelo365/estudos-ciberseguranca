@@ -4,10 +4,7 @@
 
 ## As 7 fases
 
-1. **Reconhecimento (Reconnaissance):** Fase de planejamento dos atacantes. Onde realizam pesquisas para descobrir quais alvos vão dar permissão pra cumprir o ataque.
-- endereços de e-mail
-- identificação de funcionários em redes sociais, comunicação de imprensa e listas de participantes de conferência
-- descobrir servidores expostos a internet. 
+1. **Reconhecimento (Reconnaissance):** recolhe e-mails, identifica funcionários em redes sociais, coleta informações de empresas e procura servidores expostos na internet. Essas são as informações que o atacante coleta pra decidir por onde entrar.
 2. **Armamento (Weaponization):**
 3. **Entrega (Delivery):**
 4. **Exploração (Exploitation):**
