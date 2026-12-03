@@ -19,7 +19,8 @@
 A fase 1 equivale à tática de Reconhecimento (TA0043) do MITRE ATT&CK. É nela que está a técnica de varredura ativa (T1595).
 
 ## Diferença entre os dois
-- Reconhecimento: Na cyber kill chain mostra a ordem do ataque e na MITRE ATT&CK mostra as técnicas usadas em cada ataque.
+- A Cyber Kill Chain mostra a ordem das etapas de um ataque.
+- O MITRE ATT&CK detalha as técnicas que o atacante usa em cada tática (objetivo).
 
 ## O que eu aprendi
 
