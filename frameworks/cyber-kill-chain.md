@@ -23,7 +23,7 @@
 - Priorizar defesas em torno de determinadas tecnologias ou pessoas com base na atividade de reconhecimento. 
 
 ## Ligação com o MITRE ATT&CK 
-Mostra
+Mostra como é feito o reconhecimento e o objetivo, citando exemplos por onde ataque é feito.
 
 ## Diferença entre os dois
 
