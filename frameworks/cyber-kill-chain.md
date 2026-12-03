@@ -1,10 +1,10 @@
 # Cyber Kill Chain
 
-**O que é:** 
+**O que é:** Criado pela Lockheed Martin é um modelo dividido em 7 partes. O atacante precisa cumprir todas para invadir um sistema, e o defensor precisa interceptar em apenas uma para impedir a invasão. 
 
 ## As 7 fases
 
-1. **Reconhecimento (Reconnaissance):**
+1. **Reconhecimento (Reconnaissance):** Fase de planejamento dos atacantes. Onde realizam pesquisas para descobrir quais alvos vão dar permissão pra cumprir o ataque.
 2. **Armamento (Weaponization):**
 3. **Entrega (Delivery):**
 4. **Exploração (Exploitation):**
@@ -13,6 +13,7 @@
 7. **Ações no objetivo (Actions on Objectives):**
 
 ## Como o defensor interrompe cada fase
+Reconhecimento:
 
 ## Ligação com o MITRE ATT&CK
 
